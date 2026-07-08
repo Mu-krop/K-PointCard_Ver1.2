@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Point Card</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="card">
+
+    <div class="logoArea">
+
+      <img
+         src="images/logo.png"
+         alt="K Point Card"
+         class="logo">
+
+    </div>
+
+        <!-- スタンプ表示エリア -->
+        <div id="stampArea"></div>
+
+        <!-- ポイント表示 -->
+        <div class="status">
+            <div id="pointText">
+                <span id="point">0</span> / 20 Points
+            </div>
+
+            <div id="message">
+                あと20ポイント！
+            </div>
+        </div>
+
+        <!-- ボタン -->
+    <div class="buttons">
+
+        <img
+            id="plusBtn"
+            class="buttonImage"
+            src="images/button_plus.png"
+            alt="+1 Point">
+
+        <img
+            id="resetBtn"
+            class="buttonImage"
+            src="images/button_reset.png"
+            alt="Reset">
+
+    </div>
+
+        <!-- 更新日時 -->
+        <div id="updateTime">
+            最終更新：
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

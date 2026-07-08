@@ -1,0 +1,235 @@
+/*=========================================
+    Point Card
+    Version 1.1
+=========================================*/
+
+/* ---------- 全体 ---------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background-image:url("images/background.png");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-family:
+        "Yu Gothic",
+        sans-serif;
+
+}
+
+
+/* ---------- カード ---------- */
+
+.card{
+
+    background:rgba(255,255,255,0.75);
+
+    backdrop-filter:blur(6px);
+
+}
+
+
+/* ---------- タイトル ---------- */
+
+h1{
+
+    text-align:center;
+
+    color:#2c3e50;
+
+    margin-bottom:25px;
+
+}
+
+.logoArea{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+.logo{
+
+    width:95%;
+
+    max-width:330px;
+
+}
+
+/* ---------- スタンプ ---------- */
+
+#stampArea{
+
+    display:grid;
+
+    grid-template-columns:repeat(5,1fr);
+
+    gap:12px;
+
+    justify-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.stamp{
+
+    width:60px;
+
+    height:60px;
+
+    object-fit:contain;
+
+}
+
+
+/* ---------- ステータス ---------- */
+
+.status{
+
+    text-align:center;
+
+}
+
+#pointText{
+
+    font-size:1.6rem;
+
+    font-weight:bold;
+
+    margin-bottom:8px;
+
+}
+
+#message{
+
+    color:#d63031;
+
+    font-size:1.1rem;
+
+}
+
+
+/* ---------- ボタン ---------- */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    margin-top:30px;
+
+}
+
+button{
+
+    width:100px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#4A90E2;
+
+    color:white;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#357ABD;
+
+}
+
+button:active{
+
+    transform:scale(0.96);
+
+}
+
+.buttonImage{
+
+    width:160px;
+
+    cursor:pointer;
+
+    transition:.15s;
+
+}
+
+.buttonImage:hover{
+
+    transform:scale(1.05);
+
+}
+
+.buttonImage:active{
+
+    transform:scale(.95);
+
+}
+
+/* ---------- 更新日時 ---------- */
+
+#updateTime{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#666;
+
+    font-size:0.9rem;
+
+}
+
+
+/* ---------- スマホ ---------- */
+
+@media(max-width:480px){
+
+    .stamp{
+
+        width:50px;
+
+        height:50px;
+
+    }
+
+    button{
+
+        width:90px;
+
+        height:45px;
+
+        font-size:0.9rem;
+
+    }
+
+}
